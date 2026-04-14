@@ -1,79 +1,77 @@
-![gif](https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif)
+<h1 align="center">Oi 👋, eu sou a Joyce</h1>
 
-# oi, eu sou a joyce 👋
-
-🎓 ciência da computação  
-💻 ainda aprendendo bastante coisa (principalmente na prática)  
-🚀 atualmente estudando c, kotlin e banco de dados  
-
----
-
-## 💡 alguns projetos que fiz até agora
-
-### 🎬 catálogo de filmes (android)
-app que fiz na matéria de desenvolvimento mobile
-
-- tem tela de login e cadastro  
-- busca filmes usando api (tmdb)  
-- dá pra favoritar  
-- tem uma tela simples de configurações  
-
-usei:
-- kotlin
-- jetpack compose
-- retrofit
-- sharedpreferences  
+<p align="center">
+Estudante de Ciência da Computação 💻 <br>
+Focando em Infraestrutura, Sistemas e Desenvolvimento
+</p>
 
 ---
 
-### 🧠 exercícios em c (beecrowd)
-to usando pra treinar lógica 
+## 👩‍💻 Sobre mim
+
+Sou estudante de Ciência da Computação e estou explorando diferentes áreas da tecnologia, com interesse em:
+
+- ⚙️ Infraestrutura e sistemas
+- 🌐 Desenvolvimento de software
+- 🧠 Lógica de programação (C atualmente)
+- 📊 Modelagem de dados
+
+💡 Atualmente estou aprendendo:
+- C
+- Banco de Dados (do zero 😅)
+- Desenvolvimento Mobile (Android)
 
 ---
 
-### 🗄️ sistema de consultas (banco de dados)
-trabalho de modelagem
+## 🚀 Projetos
 
-- fiz modelo conceitual no brmodelo  
-- pensei nas entidades e relacionamentos  
-- tentei aplicar o que vi em aula  
+🔹 **Catálogo de Filmes (Android)**
+> App com login, cadastro, favoritos e consumo de API (TMDB)
 
----
+🔹 **Gerador de Pirâmide em C**
+> Exercício de lógica e estrutura de repetição
 
-### ⚙️ analisador léxico (compiladores)
-projeto em c
-
-- reconhece palavras reservadas  
-- identifica tokens  
-- gera arquivo de saída  
-- ainda to melhorando essa parte  
+🔹 **Sistema de Gerenciamento de Consultas**
+> Projeto acadêmico com modelagem de dados
 
 ---
 
-## 🛠️ o que eu sei um pouco
+## 🛠️ Tecnologias
 
-- c  
-- kotlin  
-- sql (bem básico ainda)  
-- git/github  
+### Linguagens
+![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=java)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python)
 
----
-
-## 📚 estudando agora
-
-- estrutura de dados  
-- banco de dados  
-- desenvolvimento mobile  
-- compiladores  
+### Ferramentas
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker)
 
 ---
 
-## 📊 github stats
+## 📚 Atualmente estudando
 
-![stats](https://github-readme-stats.vercel.app/api?username=JoyceMiranda21&show_icons=true&theme=tokyonight)
+- Lógica de Programação em C
+- Engenharia de Software
+- Banco de Dados
+- Desenvolvimento Mobile
 
 ---
 
-## ✉️ contato
+## 📈 GitHub Stats
 
-- linkedin: [(https://www.linkedin.com/in/joyce-miranda-412003193/)]
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=JoyceMiranda21&show_icons=true&theme=tokyonight" />
+</p>
+
+---
+
+## 📫 Contato
+
+- LinkedIn: [(https://www.linkedin.com/in/joyce-miranda-412003193/)]
+- Email: joycemiranda0007@gmail.com
+
+---
+
+⭐ Sempre aprendendo e evoluindo!

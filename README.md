@@ -1,77 +1,111 @@
-<h1 align="center">Oi 👋, eu sou a Joyce</h1>
+<div align="center">
 
-<p align="center">
-Estudante de Ciência da Computação 💻 <br>
-Focando em Infraestrutura, Sistemas e Desenvolvimento
-</p>
+# Joyce Miranda 👋
 
----
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=24&pause=1000&color=8A2BE2&center=true&vCenter=true&width=700&lines=Ci%C3%AAncia+da+Computa%C3%A7%C3%A3o;Infraestrutura+%7C+Linux+%7C+Redes;Android+Developer+com+Kotlin;Estudando+Sistemas+e+Compiladores" />
 
-## 👩‍💻 Sobre mim
-
-Sou estudante de Ciência da Computação e estou explorando diferentes áreas da tecnologia, com interesse em:
-
-- ⚙️ Infraestrutura e sistemas
-- 🌐 Desenvolvimento de software
-- 🧠 Lógica de programação (C atualmente)
-- 📊 Modelagem de dados
-
-💡 Atualmente estou aprendendo:
-- C
-- Banco de Dados (do zero 😅)
-- Desenvolvimento Mobile (Android)
+</div>
 
 ---
 
-## 🚀 Projetos
+# 💻 Sobre mim
 
-🔹 **Catálogo de Filmes (Android)**
-> App com login, cadastro, favoritos e consumo de API (TMDB)
-
-🔹 **Gerador de Pirâmide em C**
-> Exercício de lógica e estrutura de repetição
-
-🔹 **Sistema de Gerenciamento de Consultas**
-> Projeto acadêmico com modelagem de dados
+🎓 Estudante de Ciência da Computação  
+🐧 Explorando Linux, Infraestrutura e Redes  
+📱 Desenvolvendo aplicações Android com Kotlin + Jetpack Compose  
+⚙️ Aprendendo mais sobre sistemas, automação e compiladores  
+🖥️ Interessada em virtualização, servidores e cloud  
 
 ---
 
-## 🛠️ Tecnologias
+# 🚀 Tecnologias
 
-### Linguagens
+<div align="center">
+
+![Linux](https://img.shields.io/badge/Linux-111111?style=for-the-badge&logo=linux)
+![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin)
+![Android](https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android)
 ![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=java)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python)
-
-### Ferramentas
+![MySQL](https://img.shields.io/badge/MySQL-111111?style=for-the-badge&logo=mysql)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker)
+![VSCode](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visual-studio-code)
+![Android Studio](https://img.shields.io/badge/Android_Studio-111111?style=for-the-badge&logo=android-studio)
+
+</div>
 
 ---
 
-## 📚 Atualmente estudando
+# 📚 Atualmente estudando
 
-- Lógica de Programação em C
-- Engenharia de Software
-- Banco de Dados
-- Desenvolvimento Mobile
-
----
-
-## 📈 GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=JoyceMiranda21&show_icons=true&theme=tokyonight" />
-</p>
+- Linux 🐧
+- Infraestrutura de TI 🖥️
+- Redes 🌐
+- Android com Kotlin 📱
+- Jetpack Compose ⚡
+- Compiladores e Autômatos ⚙️
+- Banco de Dados 💾
+- Virtualização e VMs 🧩
 
 ---
 
-## 📫 Contato
+# 🛠️ Projetos
 
-- LinkedIn: [(https://www.linkedin.com/in/joyce-miranda-412003193/)]
-- Email: joycemiranda0007@gmail.com
+## 📱 Android
+
+### 🎬 CatalogoFilmes
+Aplicativo Android desenvolvido em Kotlin + Jetpack Compose utilizando API da TMDB.
+
+### ⏰ AgendaAlarmes
+Aplicativo de agendamento e gerenciamento de alarmes.
 
 ---
 
-⭐ Sempre aprendendo e evoluindo!
+## 🖥️ Infraestrutura
+
+### 🐧 linux-lab
+Repositório com comandos Linux, scripts Bash, configuração de VMs e estudos de servidores.
+
+### 🌐 laboratorio-redes
+Estudos sobre redes, DNS, protocolos, configuração de ambientes e infraestrutura.
+
+---
+
+## ⚙️ Sistemas e C
+
+### 🔤 analisador-lexico-c
+Projeto de compiladores desenvolvido em linguagem C.
+
+### 💡 exercicios-beecrowd-c
+Coleção de exercícios resolvidos em C.
+
+---
+
+# 📊 Estatísticas
+
+<div align="center">
+
+<img height="180em" src="https://github-readme-stats.vercel.app/api?username=SEUUSUARIO&show_icons=true&theme=tokyonight&hide_border=true"/>
+
+<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SEUUSUARIO&layout=compact&theme=tokyonight&hide_border=true"/>
+
+</div>
+
+---
+
+# 🔥 Streak
+
+<div align="center">
+
+<img src="https://streak-stats.demolab.com?user=SEUUSUARIO&theme=tokyonight&hide_border=true"/>
+
+</div>
+
+---
+
+# 🌌 Ambiente
+
+```bash
+OS: Linux
+Editor: VS Code
+Terminal: PowerShell / Bash
+Focus: Infrastructure & Android Development
